@@ -1,0 +1,47 @@
+{
+  "MBG2901809": {
+    "status": "Waiting for payment",
+    "statusClass": "pending",
+    "sender": "Victor Dieter, Lessingstraße 11, 18209 Bad Doberan, Germany",
+    "receiver": "Richard Allen Williams, Carrer de l'Onyar 20, 17253 Mont-ras, Girona, Spain",
+    "price": "38.000 €",
+    "description": "Manufacturer: Mercedes-Benz <br>Model: G 320 CDI Cabrio <br>Chassis number: VBKUSV403HM706417<br>First registration: 07/2008 <br> Mileage: 333.639 km <br> Power: 165 kW (224 PS)<br> Engine capacity: 2987 cm³<br> <br> The car is fully functional, no falls or accidents.<br> A lot of new extras during a restoration <br> German Registration. All papers, service book, and keys are included.",
+    "address": "Richard Allen Williams <br> Carrer de l'Onyar 20 <br> 17253 Mont-ras, Girona <br>Spain<br>Telefon: +1 2397109145",
+    "documents": [
+      {
+        "name": "Delivery note",
+        "url": "docs/Delivery_note.pdf"
+      },
+      {
+        "name": "Purchase contract",
+        "url": "docs/Purchase_Contract.pdf"
+      },
+      {
+        "name": "Invoice",
+        "url": "docs/Invoice.pdf"
+      },
+      {
+        "name": "Terms & Conditions",
+        "url": "docs/Terms.pdf"
+      }
+    ],
+    "orderDate": "26-05-2026",
+    "deliveryDate": "05-06-2026",
+    "pickup": {
+      "street": "Lessingstraße 11",
+      "postal_code": "18209",
+      "city": "Bad Doberan",
+      "country": "Germany",
+      "lat": "",
+      "lng": ""
+    },
+    "delivery": {
+      "street": "Carrer de l'Onyar 20",
+      "postal_code": "17253",
+      "city": "Girona",
+      "country": "Spain",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
